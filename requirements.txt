@@ -1,0 +1,6 @@
+# Python packages of the die study (tested with Python 3.13.3)
+# install:  pip install -r requirements.txt
+numpy>=2.2          # arrays, evaluation
+scipy>=1.16         # interpolation, picture masks
+matplotlib>=3.10    # plots
+pillow>=12.0        # pictures, animations

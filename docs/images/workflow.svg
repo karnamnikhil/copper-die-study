@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="1146" viewBox="0 0 680 1146" role="img"><title>Workflow of the study</title><desc>Inputs, validation, optimisation loop with five steps for each die, final search, checks and variants.</desc><style>text{font-family:"Segoe UI",Arial,Helvetica,sans-serif}.th{font-size:14px;font-weight:600;fill:#1f2933}.ts{font-size:12px;fill:#4a5561}
+.arr{stroke:#7b8794;stroke-width:1.5;fill:none}
+.c-gray rect,rect.c-gray{fill:#eceff2;stroke:#7b8794}.c-teal rect,rect.c-teal{fill:#dff3ea;stroke:#0f6e56}.c-teal text{fill:#085041}
+.c-purple rect,rect.c-purple{fill:#e9e7fb;stroke:#534ab7}.c-purple text{fill:#3c3489}.c-coral rect,rect.c-coral{fill:#fbe6de;stroke:#b8431b}.c-coral text{fill:#712b13}</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#7b8794" stroke-width="1.5"/></marker></defs>
+<rect width="680" height="1146" rx="10" fill="#ffffff"/>
+<g class="c-gray"><rect x="190" y="16" width="274" height="52" rx="8" stroke-width="0.8"/>
+<text class="th" x="327" y="38" text-anchor="middle">Inputs</text>
+<text class="ts" x="327" y="56" text-anchor="middle">inputs.ini: material, friction, limits</text>
+</g>
+<path d="M327 68V106" class="arr" marker-end="url(#arrow)"/>
+<text class="ts" x="317" y="92" text-anchor="end">measured strength and fracture curve</text>
+<text class="ts" x="337" y="92" text-anchor="start">friction 0.12, load limit 60 %</text>
+<rect x="16" y="108" width="626" height="138" rx="12" fill="none" stroke="#D85A30" stroke-dasharray="5 4"/>
+<text class="th" x="28" y="130" text-anchor="start">Check of the model</text>
+<text class="ts" x="630" y="130" text-anchor="end">real_tests.py, chain.py</text>
+<g class="c-coral"><rect x="28" y="142" width="188" height="52" rx="8" stroke-width="0.8"/>
+<text class="th" x="122" y="164" text-anchor="middle">9 published tests</text>
+<text class="ts" x="122" y="182" text-anchor="middle">copper and steel wire</text>
+</g>
+<text class="ts" x="122" y="211" text-anchor="middle">force −3.5 to +8.1 % off,</text>
+<text class="ts" x="122" y="227" text-anchor="middle">limit ±10 %: passed</text>
+<g class="c-teal"><rect x="235" y="142" width="188" height="52" rx="8" stroke-width="0.8"/>
+<text class="th" x="329" y="164" text-anchor="middle">2.5 → 1.0 mm</text>
+<text class="ts" x="329" y="182" text-anchor="middle">84 % reduction</text>
+</g>
+<text class="ts" x="329" y="211" text-anchor="middle">breaks at 6, 9, 12 and 15°,</text>
+<text class="ts" x="329" y="227" text-anchor="middle">at about 560 N</text>
+<path d="M216 168H233" class="arr" marker-end="url(#arrow)"/>
+<g class="c-teal"><rect x="442" y="142" width="188" height="52" rx="8" stroke-width="0.8"/>
+<text class="th" x="536" y="164" text-anchor="middle">2.5 → 2.1 mm</text>
+<text class="ts" x="536" y="182" text-anchor="middle">29 % reduction</text>
+</g>
+<text class="ts" x="536" y="211" text-anchor="middle">safe at 6, 9, 12 and 15°,</text>
+<text class="ts" x="536" y="227" text-anchor="middle">load 50 to 55 %</text>
+<path d="M423 168H440" class="arr" marker-end="url(#arrow)"/>
+<path d="M327 246V288" class="arr" marker-end="url(#arrow)"/>
+<text class="ts" x="317" y="264" text-anchor="end">chain.py writes</text>
+<text class="ts" x="317" y="280" text-anchor="end">the LS-OPT project</text>
+<text class="ts" x="337" y="264" text-anchor="start">reduction 25 to 45 %,</text>
+<text class="ts" x="337" y="280" text-anchor="start">half-angle 6 to 15°, radii 0 to 2 mm</text>
+<g class="c-purple"><rect x="190" y="290" width="274" height="52" rx="8" stroke-width="0.8"/>
+<text class="th" x="327" y="312" text-anchor="middle">LS-OPT proposes 10 dies</text>
+<text class="ts" x="327" y="330" text-anchor="middle">reduction, half-angle, two radii</text>
+</g>
+<text class="ts" x="564" y="306" text-anchor="middle">3 rounds, each one</text>
+<text class="ts" x="564" y="334" text-anchor="middle">closer to the best die</text>
+<path d="M327 342V372" class="arr" marker-end="url(#arrow)"/>
+<text class="ts" x="317" y="362" text-anchor="end">one die after the other</text>
+<rect x="16" y="374" width="626" height="200" rx="12" fill="none" stroke="#7b8794" stroke-dasharray="5 4"/>
+<text class="th" x="28" y="396" text-anchor="start">Steps for each die</text>
+<text class="ts" x="630" y="396" text-anchor="end">above: input, below: output</text>
+<g class="c-teal"><rect x="28" y="446" width="106" height="52" rx="8" stroke-width="0.8"/>
+<text class="th" x="81" y="468" text-anchor="middle">1 Rhino</text>
+<text class="ts" x="81" y="486" text-anchor="middle">step1_rhino.py</text>
+</g>
+<text class="ts" x="81" y="416" text-anchor="middle">die.gh,</text>
+<text class="ts" x="81" y="432" text-anchor="middle">4 values</text>
+<text class="ts" x="81" y="516" text-anchor="middle">die_profile.csv</text>
+<text class="ts" x="81" y="532" text-anchor="middle">die.stp, die.3dm</text>
+<text class="ts" x="81" y="548" text-anchor="middle">die.png</text>
+<g class="c-teal"><rect x="152" y="446" width="106" height="52" rx="8" stroke-width="0.8"/>
+<text class="th" x="205" y="468" text-anchor="middle">2 Python</text>
+<text class="ts" x="205" y="486" text-anchor="middle">step2_model.py</text>
+</g>
+<text class="ts" x="205" y="416" text-anchor="middle">die_profile.csv,</text>
+<text class="ts" x="205" y="432" text-anchor="middle">inputs.ini</text>
+<text class="ts" x="205" y="516" text-anchor="middle">model file .k</text>
+<text class="ts" x="205" y="532" text-anchor="middle">inputs.json</text>
+<text class="ts" x="205" y="548" text-anchor="middle">start.png</text>
+<path d="M134 472H150" class="arr" marker-end="url(#arrow)"/>
+<g class="c-teal"><rect x="276" y="446" width="106" height="52" rx="8" stroke-width="0.8"/>
+<text class="th" x="329" y="468" text-anchor="middle">3 LS-DYNA</text>
+<text class="ts" x="329" y="486" text-anchor="middle">step3_solve.py</text>
+</g>
+<text class="ts" x="329" y="432" text-anchor="middle">model file .k</text>
+<text class="ts" x="329" y="516" text-anchor="middle">d3plot (stress)</text>
+<text class="ts" x="329" y="532" text-anchor="middle">rcforc (force)</text>
+<text class="ts" x="329" y="548" text-anchor="middle">glstat (energy)</text>
+<path d="M258 472H274" class="arr" marker-end="url(#arrow)"/>
+<g class="c-teal"><rect x="400" y="446" width="106" height="52" rx="8" stroke-width="0.8"/>
+<text class="th" x="453" y="468" text-anchor="middle">4 LS-PrePost</text>
+<text class="ts" x="453" y="486" text-anchor="middle">step4_prepost.py</text>
+</g>
+<text class="ts" x="453" y="416" text-anchor="middle">d3plot,</text>
+<text class="ts" x="453" y="432" text-anchor="middle">rcforc</text>
+<text class="ts" x="453" y="516" text-anchor="middle">pictures</text>
+<text class="ts" x="453" y="532" text-anchor="middle">curve plots</text>
+<text class="ts" x="453" y="548" text-anchor="middle">animations</text>
+<path d="M382 472H398" class="arr" marker-end="url(#arrow)"/>
+<g class="c-teal"><rect x="524" y="446" width="106" height="52" rx="8" stroke-width="0.8"/>
+<text class="th" x="577" y="468" text-anchor="middle">5 Python</text>
+<text class="ts" x="577" y="486" text-anchor="middle">step5_results.py</text>
+</g>
+<text class="ts" x="577" y="416" text-anchor="middle">d3plot, rcforc,</text>
+<text class="ts" x="577" y="432" text-anchor="middle">glstat</text>
+<text class="ts" x="577" y="516" text-anchor="middle">load, damage</text>
+<text class="ts" x="577" y="532" text-anchor="middle">result.json</text>
+<text class="ts" x="577" y="548" text-anchor="middle">report.html</text>
+<path d="M506 472H522" class="arr" marker-end="url(#arrow)"/>
+<path d="M327 574V608" class="arr" marker-end="url(#arrow)"/>
+<text class="ts" x="317" y="596" text-anchor="end">lsopt_link.py</text>
+<text class="ts" x="337" y="596" text-anchor="start">one line per die in history.csv</text>
+<g class="c-gray"><rect x="190" y="610" width="274" height="52" rx="8" stroke-width="0.8"/>
+<text class="th" x="327" y="632" text-anchor="middle">Results back to LS-OPT</text>
+<text class="ts" x="327" y="650" text-anchor="middle">load, force, contact pressure, uniformity</text>
+</g>
+<path d="M327 662V688" class="arr" marker-end="url(#arrow)"/>
+<g class="c-purple"><rect x="190" y="690" width="274" height="52" rx="8" stroke-width="0.8"/>
+<text class="th" x="327" y="712" text-anchor="middle">6 LS-OPT predicts the best die</text>
+<text class="ts" x="327" y="730" text-anchor="middle">kriging surface, load ≤ 60 %</text>
+</g>
+<path d="M464 716H664V316H466" class="arr" marker-end="url(#arrow)"/>
+<text class="ts" x="564" y="706" text-anchor="middle">next round</text>
+<path d="M327 742V780" class="arr" marker-end="url(#arrow)"/>
+<text class="ts" x="317" y="766" text-anchor="end">after 3 rounds: 30 dies</text>
+<text class="ts" x="337" y="766" text-anchor="start">and the last prediction</text>
+<g class="c-teal"><rect x="28" y="782" width="188" height="52" rx="8" stroke-width="0.8"/>
+<text class="th" x="122" y="804" text-anchor="middle">Final search</text>
+<text class="ts" x="122" y="822" text-anchor="middle">exit_search.py, fine mesh</text>
+</g>
+<text class="ts" x="122" y="851" text-anchor="middle">steps of 0.01 mm</text>
+<text class="ts" x="122" y="867" text-anchor="middle">until a die fails</text>
+<g class="c-teal"><rect x="235" y="782" width="188" height="52" rx="8" stroke-width="0.8"/>
+<text class="th" x="329" y="804" text-anchor="middle">12°: 2.00 mm</text>
+<text class="ts" x="329" y="822" text-anchor="middle">36.0 % reduction</text>
+</g>
+<text class="ts" x="329" y="851" text-anchor="middle">best tested die</text>
+<text class="ts" x="329" y="867" text-anchor="middle">of the loop</text>
+<path d="M216 808H233" class="arr" marker-end="url(#arrow)"/>
+<g class="c-teal"><rect x="442" y="782" width="188" height="52" rx="8" stroke-width="2"/>
+<text class="th" x="536" y="804" text-anchor="middle">15°: 1.98 mm</text>
+<text class="ts" x="536" y="822" text-anchor="middle">37.3 % reduction</text>
+</g>
+<text class="ts" x="536" y="851" text-anchor="middle">angle predicted by LS-OPT,</text>
+<text class="ts" x="536" y="867" text-anchor="middle">the best die</text>
+<path d="M423 808H440" class="arr" marker-end="url(#arrow)"/>
+<path d="M327 872V902" class="arr" marker-end="url(#arrow)"/>
+<rect x="16" y="904" width="626" height="200" rx="12" fill="none" stroke="#D85A30" stroke-dasharray="5 4"/>
+<text class="th" x="28" y="926" text-anchor="start">Checks and variants</text>
+<text class="ts" x="630" y="926" text-anchor="end">checkpoints.py, variants.py</text>
+<g class="c-coral"><rect x="28" y="938" width="188" height="52" rx="8" stroke-width="0.8"/>
+<text class="th" x="122" y="960" text-anchor="middle">6 new dies</text>
+<text class="ts" x="122" y="978" text-anchor="middle">predicted, then simulated</text>
+</g>
+<text class="ts" x="122" y="1007" text-anchor="middle">load at most 1.8 points off</text>
+<g class="c-coral"><rect x="235" y="938" width="188" height="52" rx="8" stroke-width="0.8"/>
+<text class="th" x="329" y="960" text-anchor="middle">Finer mesh</text>
+<text class="ts" x="329" y="978" text-anchor="middle">half the element size</text>
+</g>
+<text class="ts" x="329" y="1007" text-anchor="middle">same force: 1081 N</text>
+<g class="c-teal"><rect x="442" y="938" width="188" height="52" rx="8" stroke-width="0.8"/>
+<text class="th" x="536" y="960" text-anchor="middle">Stronger wire</text>
+<text class="ts" x="536" y="978" text-anchor="middle">420 MPa at the start</text>
+</g>
+<text class="ts" x="536" y="1007" text-anchor="middle">2.04 mm = 33.4 %, at the limit</text>
+<g class="c-teal"><rect x="28" y="1024" width="188" height="52" rx="8" stroke-width="0.8"/>
+<text class="th" x="122" y="1046" text-anchor="middle">Low friction</text>
+<text class="ts" x="122" y="1064" text-anchor="middle">0.06 instead of 0.12</text>
+</g>
+<text class="ts" x="122" y="1093" text-anchor="middle">1.89 mm = 42.8 %</text>
+<g class="c-teal"><rect x="235" y="1024" width="188" height="52" rx="8" stroke-width="0.8"/>
+<text class="th" x="329" y="1046" text-anchor="middle">Uniform strain</text>
+<text class="ts" x="329" y="1064" text-anchor="middle">U ≤ 0.08</text>
+</g>
+<text class="ts" x="329" y="1093" text-anchor="middle">2.06 mm = 32.1 %</text>
+<g class="c-teal"><rect x="442" y="1024" width="188" height="52" rx="8" stroke-width="0.8"/>
+<text class="th" x="536" y="1046" text-anchor="middle">Steel settings</text>
+<text class="ts" x="536" y="1064" text-anchor="middle">friction 0.06, bearing 1.5 mm</text>
+</g>
+<text class="ts" x="536" y="1093" text-anchor="middle">1.90 mm = 42.2 %</text>
+<rect class="c-purple" x="40" y="1119" width="12" height="12" rx="3" stroke-width="0.8"/>
+<text class="ts" x="59" y="1130" text-anchor="start">LS-OPT decides</text>
+<rect class="c-teal" x="190" y="1119" width="12" height="12" rx="3" stroke-width="0.8"/>
+<text class="ts" x="209" y="1130" text-anchor="start">simulation</text>
+<rect class="c-gray" x="320" y="1119" width="12" height="12" rx="3" stroke-width="0.8"/>
+<text class="ts" x="339" y="1130" text-anchor="start">data</text>
+<rect class="c-coral" x="420" y="1119" width="12" height="12" rx="3" stroke-width="0.8"/>
+<text class="ts" x="439" y="1130" text-anchor="start">check</text>
+</svg>

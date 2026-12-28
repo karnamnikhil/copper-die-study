@@ -1,0 +1,21 @@
+# Everything the program creates again. Kept on the computer, not on GitHub.
+/runs/
+/tests/
+/lsopt/
+/checkpoints/
+/variants/
+/results/
+/code/gh/exports/
+d3plot*
+!d3plot.py
+glstat
+rcforc
+messag
+solver_log.txt
+
+# Python and editor
+__pycache__/
+*.pyc
+.ruff_cache/
+.venv/
+.vscode/
